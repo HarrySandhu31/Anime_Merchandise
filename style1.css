@@ -1,0 +1,156 @@
+h1{
+text-align:center;
+padding:130px;
+margin:5px;
+font-size:150px;
+font-family:"Noto Sans",sans-serif;
+background-image:url('https://rukminim2.flixcart.com/image/1920/1920/kxxl9jk0/poster/i/u/n/small-ysfbc8f6-illustration-city-anime-painting-wallpaper-poster-original-imaga9xra29czwmj.jpeg?q=90');
+background-clip:text;
+background-size:cover;
+color:transparent;
+animation: animate 20s linear infinite;
+font-weight:700;
+
+}
+p{
+text-align:center;
+font-size:17px;
+color:black;
+padding:5px;
+}
+
+body{
+}
+.parent {
+  display: flex;
+  padding:1px;
+  justify-content: center; 
+  align-items: center;     
+  align-items:center;
+}
+
+@keyframes animate{
+to{
+background-position-x:-500px;
+}
+}
+
+.icon{
+font-size:38px;
+color:white;
+cursor:pointer;
+transition:0.25s;
+display:flex;
+justify-content:center;
+
+}
+
+.icon:hover{
+transform: translateY(-15px) scale(1.7);
+}
+
+.icon:hover i{
+animation: bounce 0.4s ease;
+}
+
+@keyframes bounce{
+0%{
+transform: translateY(0);
+}
+50%{
+transform:translateY(-8px);
+}
+100%{
+transform:translateY(0);
+}
+}
+
+.dock:hover{
+transform:scale(1.05);
+}
+
+.dock{
+display:flex;
+gap:100px;
+padding:18px 130px;
+margin-bottom:40px;
+border-radius:50px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+
+transition:0.3s;
+}
+.ime{
+border-radius:30%;
+}
+body{
+background-image:url('/home/nav/Downloads/gg.webp');
+background-repeat:no-repeat;
+background-size:cover;
+}
+.title span:after{
+content:'Stuff';
+animation:words 6s infinite;
+}
+@keyframes words{
+0% , 33%{
+content:"Stuff Toys";
+}
+34% , 66%{
+content:"Clothes";
+}
+67% , 100%{
+content:"Products";
+}
+}
+.search-container {
+  position: relative;
+  display: flex;
+  padding:10px;
+  justify-content: center; 
+  align-items: center;     
+  align-text:center;
+}
+}
+.search-container i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gray;
+}
+.search-container input {
+  padding-right: 35px; 
+}
+
+.search-container button{
+margin:10px;
+padding:1px;
+}
+
+
+button{
+    border:none;
+    border-radius:12px;
+    color:transparent;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.input-box:hover{
+    position:relative;
+    margin:15px 0;
+}
+
+.input-box input{
+    padding:5px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    font-size:14px;
+}
